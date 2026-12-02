@@ -69,6 +69,5 @@ I bridge the gap between building modern offline-first applications and dissecti
 
 ## 📬 Contact & Links
 
-- 💬 **Telegram:** [@your_handle](https://t.me/your_handle)
-- 💼 **LinkedIn:** [linkedin.com/in/your_profile](https://linkedin.com/in/your_profile)
-- ✉️ **Email:** `your.email@example.com`
+- 💼 **LinkedIn:** [linkedin.com/in/your_profile](https://www.linkedin.com/in/almaz-khudayberdiev/)
+- ✉️ **Email:** `zamla1@protonmail.com`
