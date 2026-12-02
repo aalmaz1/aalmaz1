@@ -52,6 +52,5 @@ Software developer based in Seoul, building offline-first cross-platform applica
 
 ### 📫 Connect With Me
 
-- 💬 **Telegram:** [@username](https://t.me/your_handle) *(замени на свой ник)*
-- 💼 **LinkedIn:** [linkedin.com/in/username](https://linkedin.com/in/your_profile) *(замени на свою ссылку)*
+- 💼 **LinkedIn:** [linkedin.com/in/username](https://www.linkedin.com/in/almaz-khudayberdiev/)
 - ✉️ **Email:** `your.email@example.com` *(замени на свою почту)*
