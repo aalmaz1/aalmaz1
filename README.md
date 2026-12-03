@@ -7,6 +7,9 @@ I bridge the gap between building modern offline-first applications and dissecti
 
 ## 🛡️ Reverse Engineering & Mobile Security
 
+> 🔬 **Encountered a suspicious scam APK?**  
+> I actively research mobile threat actors (pig butchering schemes, fake investment portals, card harvesters). If you've encountered a suspicious APK, active C2 domain, or SHA-256 hash and want it defensively analyzed, feel free to reach out via [ProtonMail](mailto:zamla1@protonmail.com).
+
 ### 🔍 [AtsermyyRE — Pig Butchering Scam APK Analysis](https://github.com/aalmaz1/AtsermyyRE)
 > **Defensive static analysis of an Android malware/scam app** used in high-profile romance investment fraud (*Pig Butchering* / 杀猪盘).
 
@@ -69,5 +72,5 @@ I bridge the gap between building modern offline-first applications and dissecti
 
 ## 📬 Contact & Links
 
-- 💼 **LinkedIn:** [linkedin.com/in/your_profile](https://www.linkedin.com/in/almaz-khudayberdiev/)
-- ✉️ **Email:** `zamla1@protonmail.com`
+- 💼 **LinkedIn:** [almaz-khudayberdiev](https://www.linkedin.com/in/almaz-khudayberdiev/)
+- ✉️ **Email (ProtonMail):** `zamla1@protonmail.com`
