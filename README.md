@@ -90,7 +90,9 @@ I bridge the gap between building modern offline-first applications and dissecti
 ## 🧰 Technical Arsenal
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=typescript,javascript,dart,python,html,css,react,flutter,tauri,vite,tailwind,firebase&perline=12" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=typescript,javascript,dart,python,html,css,react,flutter&perline=8" alt="skills" height="48" style="vertical-align:middle" />
+  <img src="assets/icons/capacitor.svg" alt="Capacitor" height="48" style="vertical-align:middle" />
+  <img src="https://skillicons.dev/icons?i=tauri,vite,tailwind,firebase,cloudflare,vitest&perline=6" alt="skills" height="48" style="vertical-align:middle" />
 </div>
 
 | Domain | Tools & Technologies |
