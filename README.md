@@ -38,8 +38,8 @@ I bridge the gap between building modern offline-first applications and dissecti
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=aalmaz1&show_icons=true&hide_border=true&theme=tokyonight&cache_seconds=86400" alt="stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aalmaz1&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&cache_seconds=86400" alt="top langs" />
+  <img height="180em" src="profile/stats.svg" alt="stats" />
+  <img height="180em" src="profile/top-langs.svg" alt="top langs" />
   <img height="180em" src="https://streak-stats.demolab.com/?user=aalmaz1&theme=tokyonight&hide_border=true" alt="streak" />
 </div>
 
