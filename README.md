@@ -3,7 +3,7 @@
   <img src="assets/banner.png" alt="Almaz — Reverse Engineer & Cross-Platform Developer" width="100%" style="border-radius:12px" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Cross-Platform+Developer+%F0%9F%93%B1;Android+Reverse+Engineer+%F0%9F%9B%A1%EF%B8%8F;Mobile+Security+%26+Threat+Intel+%F0%9F%94%8D;Offline-First+Architecture+%E2%9A%A1;Based+in+Seoul+%F0%9F%87%B0%F0%9F%87%B8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Cross-Platform+Developer;Android+Reverse+Engineer;Mobile+Security+%26+Threat+Intelligence;Offline-First+Architecture;Based+in+Seoul%2C+South+Korea" alt="Typing SVG" />
   </a>
 
   <p>
