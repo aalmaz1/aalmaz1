@@ -81,9 +81,13 @@ I bridge the gap between building modern offline-first applications and dissecti
 - **Live Demo:** [pixelwordhunter.d1amond.workers.dev](https://pixelwordhunter.d1amond.workers.dev)
 - **Stack:** `JavaScript (ESM)` · `Vite` · `Workbox (PWA)` · `Firebase` · `Vitest`
 
-### 📄 [GithubLink2PDF — ATS Resume Builder](https://github.com/aalmaz1/githublink2pdf)
-> Client-side app that turns public GitHub profile metadata into print-ready, ATS-compliant PDF resumes with 30 switchable themes.
-- **Stack:** `TypeScript` · `Vite` · `TailwindCSS`
+### 📍 [Pinple — Location-Based Campus Meetup Matching](https://github.com/aalmaz1/pinple)
+> **Location-based small-group matching app for Kongju National University students** — find, create, and join study, workout, food-tour, and hobby clubs in real time around a live campus map.
+
+- **Explore Mode:** Instagram-style map browsing — tap a categorized card pin (KNU brand colors) and a bottom card slider appears while the map smoothly pans to the meetup; immersive group page with an expandable map sheet, glass buttons, and haptic feedback.
+- **Smart Geofencing:** DMZ-aware boundary logic based on the Military Demarcation Line curve, with warnings near restricted zones; sign-up restricted to university-domain accounts (`@smail.kongju.ac.kr`).
+- **Optimized Builds:** WebP assets (-70%), R8 compression, ABI-split APKs (~22 MB arm64), full KO/EN/RU localization.
+- **Stack:** `Flutter` · `Dart` · `Riverpod` · `Firebase` · `Naver Maps SDK` · `Geolocator` · `go_router`
 
 ---
 
