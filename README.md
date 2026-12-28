@@ -13,7 +13,7 @@
   </p>
 
   <!-- TROPHIES -->
-  <img src="https://github-profile-trophy.vercel.app/?username=aalmaz1&theme=tokyonight&column=7&margin-w=15&margin-h=15&no-frame=true&rank=S-A-B-C" alt="trophies" />
+  <img src="https://github-trophies.vercel.app/?username=aalmaz1&theme=tokyonight&column=7&margin-w=15&margin-h=15&no-frame=true&rank=S-A-B-C" alt="trophies" />
 
   <!-- CONTACT BADGES -->
   <p>
@@ -38,8 +38,8 @@ I bridge the gap between building modern offline-first applications and dissecti
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=aalmaz1&show_icons=true&hide_border=true&count_private=true&theme=tokyonight&include_all_commits=true" alt="stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aalmaz1&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="top langs" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=aalmaz1&show_icons=true&hide_border=true&theme=tokyonight&cache_seconds=86400" alt="stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aalmaz1&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&cache_seconds=86400" alt="top langs" />
   <img height="180em" src="https://streak-stats.demolab.com/?user=aalmaz1&theme=tokyonight&hide_border=true" alt="streak" />
 </div>
 
@@ -90,13 +90,13 @@ I bridge the gap between building modern offline-first applications and dissecti
 ## 🧰 Technical Arsenal
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=androidstudio,java,python,dart,flutter,typescript,javascript,html,css,react,vite,tailwind,firebase,capacitor,tauri,git,github,linux,bash,cloudflare&perline=10" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=typescript,javascript,dart,flutter,python,html,css,react,vite,tailwind,firebase,capacitor,tauri,git,github&perline=8" alt="skills" />
 </div>
 
 | Domain | Tools & Technologies |
 | :--- | :--- |
 | **Reverse Engineering & Security** | Dalvik Bytecode, Smali Patching, `apktool`, `jadx`, APK Repackaging/Signing, Threat Analysis, OSINT |
-| **Languages** | TypeScript, JavaScript (ES6+), Dart, Smali, Java, Python, HTML5/CSS3 |
+| **Languages** | TypeScript, JavaScript (ES6+), Dart, Smali, Python, HTML5/CSS3 |
 | **Mobile & Cross-Platform** | Flutter, Android SDK, Capacitor, Tauri |
 | **Frontend & Architecture** | React, Vite, PWA / Service Workers, Offline-First Architecture, TailwindCSS |
 | **Backend & Cloud** | Firebase (Auth, Firestore), Cloudflare Pages / Workers |
