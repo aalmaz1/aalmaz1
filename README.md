@@ -78,7 +78,7 @@ I bridge the gap between building modern offline-first applications and dissecti
 > Retro arcade-style TOEIC vocabulary trainer built completely framework-free.
 
 - **Core:** Zero-framework vanilla JS SPA, custom CRT scanline engine, synthesized Web Audio, spaced-repetition, offline Workbox SW.
-- **Live Demo:** [pixelwordhunter.d1amond.workers.dev](https://pixelwordhunter.d1amond.workers.dev)
+- **Live Demo:** [pixelwordhunter.pages.dev](https://pixelwordhunter.pages.dev/)
 - **Stack:** `JavaScript (ESM)` · `Vite` · `Workbox (PWA)` · `Firebase` · `Vitest`
 
 ### 📍 [Pinple — Location-Based Campus Meetup Matching](https://github.com/aalmaz1/pinple)
