@@ -92,6 +92,8 @@ I bridge the gap between building modern offline-first applications and dissecti
 <div align="center">
   <img src="https://skillicons.dev/icons?i=typescript,javascript,dart,python,html,css,react,flutter&perline=8" alt="skills" height="48" style="vertical-align:middle" />
   <img src="assets/icons/capacitor.svg" alt="Capacitor" height="48" style="vertical-align:middle" />
+</div>
+<div align="center">
   <img src="assets/icons/android.svg" alt="Android" height="48" style="vertical-align:middle" />
   <img src="https://skillicons.dev/icons?i=tauri,vite,tailwind,firebase,cloudflare,vitest,linux,bash&perline=8" alt="skills" height="48" style="vertical-align:middle" />
 </div>
